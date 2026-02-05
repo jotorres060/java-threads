@@ -3,7 +3,7 @@ package com.jotorres.threads.executor;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
-public class ThreadVsExecutor {
+public class ThreadVsExecutorExample {
     public static void main(String[] args) {
         System.out.println("=== Thread");
         // Create X number of threads based on how many tasks are running
